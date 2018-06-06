@@ -9,6 +9,8 @@ Name | Datentyp | Beschreibung (optional)
 **currency** | `string` | Dreistelliger Währungscode
 **type** | `string` | z.B. Roman, Comic, Sachbuch, Manga ...
 
+***
+
 ### Author
 Name | Datentyp | Beschreibung (optional)
 ---------|---------|---------
@@ -16,11 +18,15 @@ Name | Datentyp | Beschreibung (optional)
 **name** | `string` | 
 **isArtist** | `bool` | `true`, wenn es sich bei der Person um einen Künstler oder Zeichner handelt (bei Comics oder Mangas)
 
+***
+
 ### Genre
 Name | Datentyp | Beschreibung (optional)
 ---------|---------|---------
 **id** | `string` | UUID
 **name** | `string` | 
+
+***
 
 ### Series
 Name | Datentyp | Beschreibung (optional)
