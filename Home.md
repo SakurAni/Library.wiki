@@ -1,11 +1,16 @@
-# Dokumentation
+# SakurAniLibrary - Dokumentation
 
-1. UI /UX | 2. Konzeption | 3. Programmierung
------------- | ------------- | -------------
-TODO: Create | 2.1 [API Dokumentation](https://github.com/SakurAni/Library/wiki/api) | TODO: Create
+## 1. Allgemeines
+1.1 [Datenstruktur](https://github.com/SakurAni/Library/wiki/datenstruktur) <br>
+1.2 Wireframes und Mockups
+1.3 Styleguide
 
+## 2. Backend
+2.1 [API Dokumentation](https://github.com/SakurAni/Library/wiki/api) <br>
+2.2 MySQL Connection
 
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+## 3. Web
+-- coming soon
+
+## 4. App
+-- coming soon
