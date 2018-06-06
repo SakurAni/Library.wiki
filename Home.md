@@ -2,7 +2,7 @@
 
 ## 1. Allgemeines
 1.1 [Datenstruktur](https://github.com/SakurAni/Library/wiki/datenstruktur) <br>
-1.2 Wireframes und Mockups
+1.2 Wireframes und Mockups <br>
 1.3 Styleguide
 
 ## 2. Backend
