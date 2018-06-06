@@ -1,5 +1,3 @@
-# API Dokumentation
-
 ## Book
 ![GET](http://92.222.161.228/assets/HTTP_GET4.png) | 200 - OK | **`/api/book/`**
 ------------ | ------------- | ------------- 
