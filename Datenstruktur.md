@@ -1,3 +1,6 @@
+###### INFORMATION
+Eine schematische Darstellung der Datenabbildung innerhalb der MySQL Datenbank findet sich auf der Seite [SQL-Datenbank](https://github.com/SakurAni/Library/wiki/SQL-Datenbank)
+
 ### Book
 Name | Datentyp | Beschreibung (optional)
 ---------|---------|---------
