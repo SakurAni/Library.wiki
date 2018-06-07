@@ -7,7 +7,7 @@
 
 ## 2. Backend
 2.1 [API Dokumentation](https://github.com/SakurAni/Library/wiki/API-Dokumentation) <br>
-2.2 MySQL Connection
+2.2 [MySQL Connection](https://github.com/SakurAni/Library/wiki/MySQL-Connection)
 
 ## 3. Web
 -- coming soon
