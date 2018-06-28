@@ -1,5 +1,7 @@
 Für die Verbindung zur MySQL Datenbank wird das **Entity Framework Core** verwendet. Da es hier jedoch keinen offiziellen Data Provider für MySQL Datenbanken gibt, muss auf Drittanbieter Software zurückgegriffen werden. Verwendet wird daher der [MySQL Provider von Pomelo](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql).
 
+Die Weboberfläche zur Datenbank ist über phpmyadmin **[hier](http://92.222.161.228/phpmyadmin/)** erreichbar.
+
 ### Konfiguration
 Um erfolgreich eine Datenbankverbindung herstellen zu können, benötigt die Anwendung einen so genannten Connection String, welcher in der Datei `appsettings.json` wie im folgenden dargestellt abgelegt wird.
 
